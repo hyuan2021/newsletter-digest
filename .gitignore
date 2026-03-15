@@ -1,0 +1,12 @@
+# Personal config — never commit these
+.env
+.notion/
+gogconfig/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Generated output
+../outputs/
